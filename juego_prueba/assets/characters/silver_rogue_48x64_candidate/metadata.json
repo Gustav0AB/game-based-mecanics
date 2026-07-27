@@ -1,0 +1,341 @@
+{
+  "group_id": null,
+  "states": [
+    {
+      "character": {
+        "id": "b4456b47-9b90-4d12-a425-9e115cd0df38",
+        "name": "Original young androgynous agile fantasy rogue, abundant short layered silver-white hair with pale lavender shadows and long face-framing bangs, short crimson jacket and red neck scarf over a fitted black light-armor shirt, dark petroleum-blue fitted trousers, slim utility belt with small pouches, segmented steel-gray forearm wraps, fingerless gloves, tall black boots, no visible weapon, compact readable silhouette, full body with feet visible",
+        "prompt": "Original young androgynous agile fantasy rogue, abundant short layered silver-white hair with pale lavender shadows and long face-framing bangs, short crimson jacket and red neck scarf over a fitted black light-armor shirt, dark petroleum-blue fitted trousers, slim utility belt with small pouches, segmented steel-gray forearm wraps, fingerless gloves, tall black boots, no visible weapon, compact readable silhouette, full body with feet visible",
+        "size": {
+          "width": 124,
+          "height": 124
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-07-26T20:04:11.657486+00:00"
+      },
+      "folder": "Original_young_androgynous_agile_fantasy_rogue_abu",
+      "frames": {
+        "rotations": {
+          "south": "Original_young_androgynous_agile_fantasy_rogue_abu/rotations/south.png",
+          "south-east": "Original_young_androgynous_agile_fantasy_rogue_abu/rotations/south-east.png",
+          "east": "Original_young_androgynous_agile_fantasy_rogue_abu/rotations/east.png",
+          "north-east": "Original_young_androgynous_agile_fantasy_rogue_abu/rotations/north-east.png",
+          "north": "Original_young_androgynous_agile_fantasy_rogue_abu/rotations/north.png",
+          "north-west": "Original_young_androgynous_agile_fantasy_rogue_abu/rotations/north-west.png",
+          "west": "Original_young_androgynous_agile_fantasy_rogue_abu/rotations/west.png",
+          "south-west": "Original_young_androgynous_agile_fantasy_rogue_abu/rotations/south-west.png"
+        },
+        "animations": {
+          "idle_unarmed": {
+            "north-east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_007.png"
+            ],
+            "south-east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_007.png"
+            ],
+            "west": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_007.png"
+            ],
+            "east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_007.png"
+            ],
+            "north": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_007.png"
+            ],
+            "south-west": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_007.png"
+            ],
+            "south": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_007.png"
+            ],
+            "north-west": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_007.png"
+            ]
+          },
+          "animating": {
+            "north-west": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/north-west/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/north-west/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/north-west/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/north-west/frame_003.png"
+            ],
+            "north": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/north/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/north/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/north/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/north/frame_003.png"
+            ],
+            "south-east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/south-east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/south-east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/south-east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/south-east/frame_003.png"
+            ],
+            "south-west": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/south-west/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/south-west/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/south-west/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/south-west/frame_003.png"
+            ],
+            "east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/east/frame_003.png"
+            ],
+            "north-east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/north-east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/north-east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/north-east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/north-east/frame_003.png"
+            ],
+            "south": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/south/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/south/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/south/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/south/frame_003.png"
+            ],
+            "west": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/west/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/west/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/west/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/animating/west/frame_003.png"
+            ]
+          },
+          "walk_east_fixed": {
+            "east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_east_fixed/east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_east_fixed/east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_east_fixed/east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_east_fixed/east/frame_003.png"
+            ]
+          },
+          "walk_unarmed_fluid": {
+            "north-west": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_007.png"
+            ],
+            "south-west": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_007.png"
+            ],
+            "west": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_007.png"
+            ],
+            "north": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_007.png"
+            ],
+            "east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_007.png"
+            ],
+            "north-east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_007.png"
+            ],
+            "south": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_007.png"
+            ],
+            "south-east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_007.png"
+            ]
+          },
+          "idle_sword": {
+            "north": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north/frame_007.png"
+            ],
+            "east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/east/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/east/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/east/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/east/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/east/frame_007.png"
+            ],
+            "west": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/west/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/west/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/west/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/west/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/west/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/west/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/west/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/west/frame_007.png"
+            ],
+            "south-west": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-west/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-west/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-west/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-west/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-west/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-west/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-west/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-west/frame_007.png"
+            ],
+            "south-east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-east/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-east/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-east/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-east/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south-east/frame_007.png"
+            ],
+            "north-east": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-east/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-east/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-east/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-east/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-east/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-east/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-east/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-east/frame_007.png"
+            ],
+            "south": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/south/frame_007.png"
+            ],
+            "north-west": [
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-west/frame_000.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-west/frame_001.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-west/frame_002.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-west/frame_003.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-west/frame_004.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-west/frame_005.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-west/frame_006.png",
+              "Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_sword/north-west/frame_007.png"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-07-26T22:40:57.878058"
+}

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = &"basic_sword"
+display_name = "Espada básica"
+description = "Arma inicial de espadachín. Ataque físico +5."
+item_type = 1
+equipment_slot = 1
+max_stack = 1
+physical_attack_bonus = 5

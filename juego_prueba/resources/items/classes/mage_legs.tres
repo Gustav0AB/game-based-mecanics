@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = &"mage_legs"
+display_name = "Pantalones de mago"
+description = "Inteligencia +2."
+item_type = 4
+equipment_slot = 4
+max_stack = 1
+intelligence_bonus = 2

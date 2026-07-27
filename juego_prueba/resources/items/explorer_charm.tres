@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"explorer_charm"
+display_name = "Amuleto del explorador"
+description = "Un amuleto llevado por exploradores experimentados. HP máximo +10."
+item_type = 2
+equipment_slot = 2
+max_stack = 1
+max_health_bonus = 10

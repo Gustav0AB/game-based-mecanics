@@ -1,0 +1,94 @@
+[gd_scene load_steps=6 format=3]
+
+[sub_resource type="StandardMaterial3D" id="StoneMaterial"]
+albedo_color = Color(0.43, 0.43, 0.39, 1)
+roughness = 0.96
+
+[sub_resource type="BoxMesh" id="UnitBoxMesh"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="CylinderMesh" id="ColumnMesh"]
+top_radius = 0.45
+bottom_radius = 0.55
+height = 3.2
+radial_segments = 10
+
+[sub_resource type="BoxShape3D" id="UnitBoxShape"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="CylinderShape3D" id="ColumnShape"]
+radius = 0.55
+height = 3.2
+
+[node name="Ruins" type="Node3D"]
+
+[node name="Stonework" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 6
+
+[node name="BackWall" type="MeshInstance3D" parent="Stonework"]
+position = Vector3(0, 1.5, -4)
+scale = Vector3(10, 3, 0.45)
+material_override = SubResource("StoneMaterial")
+mesh = SubResource("UnitBoxMesh")
+
+[node name="BackWallCollision" type="CollisionShape3D" parent="Stonework"]
+position = Vector3(0, 1.5, -4)
+scale = Vector3(10, 3, 0.45)
+shape = SubResource("UnitBoxShape")
+
+[node name="LeftWall" type="MeshInstance3D" parent="Stonework"]
+position = Vector3(-5, 1.0, 0)
+scale = Vector3(0.45, 2, 8)
+material_override = SubResource("StoneMaterial")
+mesh = SubResource("UnitBoxMesh")
+
+[node name="LeftWallCollision" type="CollisionShape3D" parent="Stonework"]
+position = Vector3(-5, 1.0, 0)
+scale = Vector3(0.45, 2, 8)
+shape = SubResource("UnitBoxShape")
+
+[node name="BrokenRightWall" type="MeshInstance3D" parent="Stonework"]
+position = Vector3(5, 0.65, -1.5)
+scale = Vector3(0.45, 1.3, 5)
+material_override = SubResource("StoneMaterial")
+mesh = SubResource("UnitBoxMesh")
+
+[node name="RightWallCollision" type="CollisionShape3D" parent="Stonework"]
+position = Vector3(5, 0.65, -1.5)
+scale = Vector3(0.45, 1.3, 5)
+shape = SubResource("UnitBoxShape")
+
+[node name="Column1" type="MeshInstance3D" parent="Stonework"]
+position = Vector3(-2.8, 1.6, 1.5)
+material_override = SubResource("StoneMaterial")
+mesh = SubResource("ColumnMesh")
+
+[node name="Column1Collision" type="CollisionShape3D" parent="Stonework"]
+position = Vector3(-2.8, 1.6, 1.5)
+shape = SubResource("ColumnShape")
+
+[node name="Column2" type="MeshInstance3D" parent="Stonework"]
+position = Vector3(2.8, 1.1, 1.5)
+scale = Vector3(1, 0.7, 1)
+material_override = SubResource("StoneMaterial")
+mesh = SubResource("ColumnMesh")
+
+[node name="Column2Collision" type="CollisionShape3D" parent="Stonework"]
+position = Vector3(2.8, 1.1, 1.5)
+scale = Vector3(1, 0.7, 1)
+shape = SubResource("ColumnShape")
+
+[node name="Rubble1" type="MeshInstance3D" parent="."]
+position = Vector3(3.8, 0.35, 2.8)
+scale = Vector3(1.2, 0.7, 0.8)
+rotation_degrees = Vector3(0, 24, 8)
+material_override = SubResource("StoneMaterial")
+mesh = SubResource("UnitBoxMesh")
+
+[node name="Rubble2" type="MeshInstance3D" parent="."]
+position = Vector3(-1.5, 0.25, -2.7)
+scale = Vector3(0.8, 0.5, 1)
+rotation_degrees = Vector3(0, -18, -5)
+material_override = SubResource("StoneMaterial")
+mesh = SubResource("UnitBoxMesh")

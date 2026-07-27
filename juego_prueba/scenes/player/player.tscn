@@ -1,0 +1,262 @@
+[gd_scene load_steps=27 format=3]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_script"]
+[ext_resource type="SpriteFrames" path="res://assets/characters/main_player_frames.tres" id="2_frames"]
+[ext_resource type="Script" path="res://scripts/camera_controller.gd" id="3_camera"]
+[ext_resource type="Script" path="res://scripts/components/health_component.gd" id="4_health"]
+[ext_resource type="Script" path="res://scripts/combat/hurtbox.gd" id="5_hurtbox"]
+[ext_resource type="Script" path="res://scripts/combat/hitbox.gd" id="6_hitbox"]
+[ext_resource type="Script" path="res://scripts/interaction/interaction_area.gd" id="7_interaction"]
+[ext_resource type="Script" path="res://scripts/interaction/dialogue_ui.gd" id="8_dialogue"]
+[ext_resource type="Script" path="res://scripts/inventory/inventory_component.gd" id="9_inventory"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_component.gd" id="10_equipment"]
+[ext_resource type="Script" path="res://scripts/components/player_stats.gd" id="11_stats"]
+[ext_resource type="PackedScene" path="res://scenes/ui/inventory_ui.tscn" id="12_inventory_ui"]
+[ext_resource type="PackedScene" path="res://scenes/ui/target_info_ui.tscn" id="13_target_ui"]
+[ext_resource type="PackedScene" path="res://scenes/ui/game_hud_menu.tscn" id="14_game_menu"]
+[ext_resource type="Script" path="res://scripts/components/progression_component.gd" id="15_progression"]
+[ext_resource type="Script" path="res://scripts/ui/player_hud.gd" id="17_hud"]
+[ext_resource type="Script" path="res://scripts/debug/elemental_debug.gd" id="18_debug"]
+[ext_resource type="Theme" path="res://resources/ui/pixel_theme.tres" id="19_theme"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape_player"]
+radius = 0.4
+height = 1.8
+
+[sub_resource type="StandardMaterial3D" id="ShadowMaterial"]
+transparency = 1
+shading_mode = 0
+cull_mode = 2
+albedo_color = Color(0.04, 0.05, 0.06, 0.32)
+
+[sub_resource type="QuadMesh" id="ShadowMesh"]
+size = Vector2(1.0, 0.5)
+
+[sub_resource type="CapsuleShape3D" id="HurtboxShape"]
+radius = 0.42
+height = 1.7
+
+[sub_resource type="BoxShape3D" id="AttackShape"]
+size = Vector3(1.15, 1.2, 1.15)
+
+[sub_resource type="SphereShape3D" id="InteractionShape"]
+radius = 1.8
+
+[node name="Player" type="CharacterBody3D" groups=["player"]]
+collision_layer = 2
+collision_mask = 5
+script = ExtResource("1_script")
+
+[node name="HealthComponent" type="Node" parent="."]
+script = ExtResource("4_health")
+max_health = 100
+
+[node name="InventoryComponent" type="Node" parent="."]
+script = ExtResource("9_inventory")
+
+[node name="EquipmentComponent" type="Node" parent="."]
+script = ExtResource("10_equipment")
+
+[node name="PlayerStats" type="Node" parent="."]
+script = ExtResource("11_stats")
+base_attack = 10
+base_max_health = 100
+
+[node name="ProgressionComponent" type="Node" parent="."]
+script = ExtResource("15_progression")
+
+[node name="CharacterAppearance" type="Node" parent="."]
+
+[node name="ElementalDebug" type="Node" parent="."]
+script = ExtResource("18_debug")
+
+[node name="ArmorSprite" type="Sprite3D" parent="CharacterAppearance"]
+position = Vector3(0, 1.05, 0.025)
+pixel_size = 0.022
+billboard = 1
+texture_filter = 0
+visible = false
+
+[node name="WeaponSprite" type="Sprite3D" parent="CharacterAppearance"]
+position = Vector3(0.42, 1.05, 0.03)
+pixel_size = 0.025
+billboard = 1
+texture_filter = 0
+visible = false
+
+[node name="Shadow" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.015, 0)
+rotation_degrees = Vector3(-90, 0, 0)
+material_override = SubResource("ShadowMaterial")
+mesh = SubResource("ShadowMesh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.9, 0)
+shape = SubResource("CapsuleShape_player")
+
+[node name="Hurtbox" type="Area3D" parent="."]
+collision_layer = 32
+collision_mask = 16
+script = ExtResource("5_hurtbox")
+team = &"player"
+invulnerability_duration = 0.75
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox"]
+position = Vector3(0, 0.85, 0)
+shape = SubResource("HurtboxShape")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="."]
+position = Vector3(0, 0.96, 0)
+sprite_frames = ExtResource("2_frames")
+animation = &"idle_down"
+pixel_size = 0.04
+billboard = 1
+alpha_cut = 2
+texture_filter = 0
+
+[node name="AttackPivot" type="Node3D" parent="."]
+
+[node name="Hitbox" type="Area3D" parent="AttackPivot"]
+collision_layer = 8
+collision_mask = 32
+script = ExtResource("6_hitbox")
+damage = 10
+knockback_strength = 3.5
+team = &"player"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AttackPivot/Hitbox"]
+shape = SubResource("AttackShape")
+disabled = true
+
+[node name="InteractionArea" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 64
+script = ExtResource("7_interaction")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractionArea"]
+position = Vector3(0, 0.8, 0)
+shape = SubResource("InteractionShape")
+
+[node name="CameraPivot" type="Node3D" parent="."]
+position = Vector3(0, 1.1, 0)
+script = ExtResource("3_camera")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot"]
+rotation_degrees = Vector3(-35, 0, 0)
+spring_length = 15.0
+margin = 0.2
+collision_mask = 1
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D"]
+current = true
+fov = 45.0
+
+[node name="HUD" type="CanvasLayer" parent="."]
+script = ExtResource("17_hud")
+
+[node name="InventoryUI" parent="HUD" instance=ExtResource("12_inventory_ui")]
+
+[node name="TargetInfo" parent="HUD" instance=ExtResource("13_target_ui")]
+
+[node name="GameMenu" parent="HUD" instance=ExtResource("14_game_menu")]
+
+[node name="HealthBackground" type="Panel" parent="HUD"]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 300.0
+offset_bottom = 222.0
+self_modulate = Color(1, 1, 1, 0.68)
+mouse_filter = 2
+theme = ExtResource("19_theme")
+
+[node name="MarginContainer" type="MarginContainer" parent="HUD"]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 284.0
+offset_bottom = 78.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HUD/MarginContainer"]
+layout_mode = 2
+
+[node name="PlayerName" type="Label" parent="HUD/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Ari"
+
+[node name="HealthLabel" type="Label" parent="HUD/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "HP: 100 / 100"
+
+[node name="HealthBar" type="ProgressBar" parent="HUD/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(260, 24)
+layout_mode = 2
+value = 100.0
+show_percentage = false
+theme = ExtResource("19_theme")
+
+[node name="ManaLabel" type="Label" parent="HUD/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "MP: 50 / 50"
+
+[node name="ManaBar" type="ProgressBar" parent="HUD/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(260, 20)
+layout_mode = 2
+value = 50.0
+show_percentage = false
+theme = ExtResource("19_theme")
+
+[node name="LevelLabel" type="Label" parent="HUD/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "LV. 1"
+
+[node name="XPBar" type="ProgressBar" parent="HUD/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(260, 18)
+layout_mode = 2
+show_percentage = false
+theme = ExtResource("19_theme")
+
+[node name="XPLabel" type="Label" parent="HUD/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "0 / 100 XP"
+
+[node name="ElementLabel" type="Label" parent="HUD/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "● NONE"
+
+[node name="InteractionPrompt" type="Label" parent="HUD"]
+visible = false
+offset_left = 700.0
+offset_top = 760.0
+offset_right = 900.0
+offset_bottom = 790.0
+text = "[E] Interactuar"
+horizontal_alignment = 1
+
+[node name="DialoguePanel" type="PanelContainer" parent="HUD" groups=["dialogue_ui"]]
+visible = false
+offset_left = 450.0
+offset_top = 700.0
+offset_right = 1150.0
+offset_bottom = 850.0
+script = ExtResource("8_dialogue")
+
+[node name="MarginContainer" type="MarginContainer" parent="HUD/DialoguePanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HUD/DialoguePanel/MarginContainer"]
+layout_mode = 2
+
+[node name="DialogueLabel" type="Label" parent="HUD/DialoguePanel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(640, 70)
+layout_mode = 2
+text = "Diálogo"
+autowrap_mode = 2
+
+[node name="ContinueHint" type="Label" parent="HUD/DialoguePanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "[E] Continuar"
+horizontal_alignment = 2

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = &"fire_gloves"
+display_name = "Fire Gloves"
+description = "Ataque +2, resistencia al fuego +10."
+item_type = 4
+equipment_slot = 5
+max_stack = 1
+physical_attack_bonus = 2
+fire_resistance_bonus = 10
+enchantment_stat = &"physical_attack"
+enchantment_bonus_per_level = 2

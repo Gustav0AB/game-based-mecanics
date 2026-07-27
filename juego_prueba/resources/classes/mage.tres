@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ClassData" load_steps=5 format=3]
+[ext_resource type="Script" path="res://scripts/classes/class_data.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/items/classes/basic_staff.tres" id="2"]
+[ext_resource type="Resource" path="res://resources/items/classes/mage_robe.tres" id="3"]
+[ext_resource type="Resource" path="res://resources/items/classes/mage_legs.tres" id="4"]
+[resource]
+script = ExtResource("1")
+id = &"mage"
+display_name = "Mago"
+description = "Personaje especializado en magia y ataques a distancia."
+stat_bonuses = {"max_mana": 30, "intelligence": 7, "magical_attack": 5}
+starting_equipment = [ExtResource("2"), ExtResource("3"), ExtResource("4")]

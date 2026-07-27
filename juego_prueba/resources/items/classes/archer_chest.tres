@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = &"archer_chest"
+display_name = "Pechera de arquero"
+description = "Defensa +2, Destreza +2."
+item_type = 4
+equipment_slot = 3
+max_stack = 1
+defense_bonus = 2
+dexterity_bonus = 2

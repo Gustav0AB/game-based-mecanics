@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = &"fire_soul"
+display_name = "Alma de Fuego"
+description = "Alma elemental FIRE. Agrega daño de fuego."
+item_type = 5
+equipment_slot = 7
+max_stack = 1
+element = 1
+elemental_damage_bonus = 8

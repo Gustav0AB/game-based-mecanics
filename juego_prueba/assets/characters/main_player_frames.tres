@@ -1,0 +1,569 @@
+[gd_resource type="SpriteFrames" load_steps=305 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_000.png" id="texture_0"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_001.png" id="texture_1"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_002.png" id="texture_2"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_003.png" id="texture_3"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_004.png" id="texture_4"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_005.png" id="texture_5"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_006.png" id="texture_6"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south/frame_007.png" id="texture_7"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_000.png" id="texture_8"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_001.png" id="texture_9"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_002.png" id="texture_10"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_003.png" id="texture_11"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_004.png" id="texture_12"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_005.png" id="texture_13"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_006.png" id="texture_14"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-east/frame_007.png" id="texture_15"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_000.png" id="texture_16"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_001.png" id="texture_17"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_002.png" id="texture_18"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_003.png" id="texture_19"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_004.png" id="texture_20"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_005.png" id="texture_21"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_006.png" id="texture_22"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/east/frame_007.png" id="texture_23"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_000.png" id="texture_24"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_001.png" id="texture_25"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_002.png" id="texture_26"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_003.png" id="texture_27"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_004.png" id="texture_28"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_005.png" id="texture_29"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_006.png" id="texture_30"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-east/frame_007.png" id="texture_31"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_000.png" id="texture_32"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_001.png" id="texture_33"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_002.png" id="texture_34"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_003.png" id="texture_35"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_004.png" id="texture_36"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_005.png" id="texture_37"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_006.png" id="texture_38"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north/frame_007.png" id="texture_39"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_000.png" id="texture_40"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_001.png" id="texture_41"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_002.png" id="texture_42"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_003.png" id="texture_43"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_004.png" id="texture_44"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_005.png" id="texture_45"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_006.png" id="texture_46"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/north-west/frame_007.png" id="texture_47"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_000.png" id="texture_48"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_001.png" id="texture_49"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_002.png" id="texture_50"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_003.png" id="texture_51"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_004.png" id="texture_52"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_005.png" id="texture_53"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_006.png" id="texture_54"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/west/frame_007.png" id="texture_55"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_000.png" id="texture_56"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_001.png" id="texture_57"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_002.png" id="texture_58"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_003.png" id="texture_59"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_004.png" id="texture_60"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_005.png" id="texture_61"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_006.png" id="texture_62"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/idle_unarmed/south-west/frame_007.png" id="texture_63"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_000.png" id="texture_64"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_001.png" id="texture_65"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_002.png" id="texture_66"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_003.png" id="texture_67"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_004.png" id="texture_68"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_005.png" id="texture_69"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_006.png" id="texture_70"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south/frame_007.png" id="texture_71"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_000.png" id="texture_72"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_001.png" id="texture_73"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_002.png" id="texture_74"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_003.png" id="texture_75"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_004.png" id="texture_76"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_005.png" id="texture_77"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_006.png" id="texture_78"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-east/frame_007.png" id="texture_79"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_000.png" id="texture_80"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_001.png" id="texture_81"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_002.png" id="texture_82"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_003.png" id="texture_83"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_004.png" id="texture_84"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_005.png" id="texture_85"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_006.png" id="texture_86"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/east/frame_007.png" id="texture_87"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_000.png" id="texture_88"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_001.png" id="texture_89"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_002.png" id="texture_90"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_003.png" id="texture_91"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_004.png" id="texture_92"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_005.png" id="texture_93"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_006.png" id="texture_94"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-east/frame_007.png" id="texture_95"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_000.png" id="texture_96"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_001.png" id="texture_97"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_002.png" id="texture_98"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_003.png" id="texture_99"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_004.png" id="texture_100"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_005.png" id="texture_101"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_006.png" id="texture_102"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north/frame_007.png" id="texture_103"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_000.png" id="texture_104"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_001.png" id="texture_105"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_002.png" id="texture_106"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_003.png" id="texture_107"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_004.png" id="texture_108"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_005.png" id="texture_109"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_006.png" id="texture_110"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/north-west/frame_007.png" id="texture_111"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_000.png" id="texture_112"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_001.png" id="texture_113"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_002.png" id="texture_114"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_003.png" id="texture_115"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_004.png" id="texture_116"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_005.png" id="texture_117"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_006.png" id="texture_118"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/west/frame_007.png" id="texture_119"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_000.png" id="texture_120"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_001.png" id="texture_121"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_002.png" id="texture_122"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_003.png" id="texture_123"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_004.png" id="texture_124"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_005.png" id="texture_125"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_006.png" id="texture_126"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_48x64_candidate/Original_young_androgynous_agile_fantasy_rogue_abu/animations/walk_unarmed_fluid/south-west/frame_007.png" id="texture_127"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_000.png" id="texture_128"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_001.png" id="texture_129"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_002.png" id="texture_130"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_003.png" id="texture_131"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_004.png" id="texture_132"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_005.png" id="texture_133"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_006.png" id="texture_134"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_007.png" id="texture_135"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_000.png" id="texture_136"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_001.png" id="texture_137"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_002.png" id="texture_138"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_003.png" id="texture_139"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_004.png" id="texture_140"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_005.png" id="texture_141"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_006.png" id="texture_142"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_007.png" id="texture_143"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_000.png" id="texture_144"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_001.png" id="texture_145"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_002.png" id="texture_146"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_003.png" id="texture_147"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_004.png" id="texture_148"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_005.png" id="texture_149"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_006.png" id="texture_150"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_007.png" id="texture_151"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_000.png" id="texture_152"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_001.png" id="texture_153"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_002.png" id="texture_154"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_003.png" id="texture_155"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_004.png" id="texture_156"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_005.png" id="texture_157"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_006.png" id="texture_158"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_007.png" id="texture_159"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_000.png" id="texture_160"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_001.png" id="texture_161"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_002.png" id="texture_162"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_003.png" id="texture_163"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_004.png" id="texture_164"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_005.png" id="texture_165"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_006.png" id="texture_166"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_007.png" id="texture_167"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_000.png" id="texture_168"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_001.png" id="texture_169"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_002.png" id="texture_170"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_003.png" id="texture_171"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_004.png" id="texture_172"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_005.png" id="texture_173"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_006.png" id="texture_174"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_007.png" id="texture_175"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_000.png" id="texture_176"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_001.png" id="texture_177"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_002.png" id="texture_178"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_003.png" id="texture_179"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_004.png" id="texture_180"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_005.png" id="texture_181"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_006.png" id="texture_182"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_007.png" id="texture_183"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_000.png" id="texture_184"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_001.png" id="texture_185"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_002.png" id="texture_186"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_003.png" id="texture_187"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_004.png" id="texture_188"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_005.png" id="texture_189"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_006.png" id="texture_190"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_007.png" id="texture_191"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_000.png" id="texture_192"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_001.png" id="texture_193"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_002.png" id="texture_194"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_003.png" id="texture_195"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_004.png" id="texture_196"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_005.png" id="texture_197"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_006.png" id="texture_198"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_007.png" id="texture_199"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_000.png" id="texture_200"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_001.png" id="texture_201"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_002.png" id="texture_202"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_003.png" id="texture_203"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_004.png" id="texture_204"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_005.png" id="texture_205"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_006.png" id="texture_206"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_007.png" id="texture_207"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_000.png" id="texture_208"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_001.png" id="texture_209"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_002.png" id="texture_210"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_003.png" id="texture_211"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_004.png" id="texture_212"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_005.png" id="texture_213"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_006.png" id="texture_214"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_007.png" id="texture_215"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_000.png" id="texture_216"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_001.png" id="texture_217"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_002.png" id="texture_218"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_003.png" id="texture_219"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_004.png" id="texture_220"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_005.png" id="texture_221"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_006.png" id="texture_222"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_007.png" id="texture_223"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_000.png" id="texture_224"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_001.png" id="texture_225"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_002.png" id="texture_226"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_003.png" id="texture_227"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_004.png" id="texture_228"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_005.png" id="texture_229"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_006.png" id="texture_230"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_007.png" id="texture_231"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_000.png" id="texture_232"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_001.png" id="texture_233"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_002.png" id="texture_234"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_003.png" id="texture_235"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_004.png" id="texture_236"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_005.png" id="texture_237"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_006.png" id="texture_238"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_007.png" id="texture_239"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_000.png" id="texture_240"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_001.png" id="texture_241"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_002.png" id="texture_242"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_003.png" id="texture_243"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_004.png" id="texture_244"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_005.png" id="texture_245"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_006.png" id="texture_246"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_007.png" id="texture_247"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_000.png" id="texture_248"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_001.png" id="texture_249"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_002.png" id="texture_250"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_003.png" id="texture_251"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_004.png" id="texture_252"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_005.png" id="texture_253"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_006.png" id="texture_254"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_007.png" id="texture_255"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_000.png" id="texture_256"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_001.png" id="texture_257"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_002.png" id="texture_258"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_003.png" id="texture_259"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_004.png" id="texture_260"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_005.png" id="texture_261"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_006.png" id="texture_262"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_007.png" id="texture_263"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_008.png" id="texture_264"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_009.png" id="texture_265"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_010.png" id="texture_266"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_011.png" id="texture_267"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_000.png" id="texture_268"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_001.png" id="texture_269"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_002.png" id="texture_270"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_003.png" id="texture_271"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_004.png" id="texture_272"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_005.png" id="texture_273"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_006.png" id="texture_274"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_007.png" id="texture_275"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_008.png" id="texture_276"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_009.png" id="texture_277"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_010.png" id="texture_278"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_011.png" id="texture_279"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_000.png" id="texture_280"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_001.png" id="texture_281"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_002.png" id="texture_282"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_003.png" id="texture_283"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_004.png" id="texture_284"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_005.png" id="texture_285"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_006.png" id="texture_286"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_007.png" id="texture_287"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_008.png" id="texture_288"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_009.png" id="texture_289"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_010.png" id="texture_290"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_011.png" id="texture_291"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_000.png" id="texture_292"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_001.png" id="texture_293"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_002.png" id="texture_294"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_003.png" id="texture_295"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_004.png" id="texture_296"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_005.png" id="texture_297"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_006.png" id="texture_298"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_007.png" id="texture_299"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_008.png" id="texture_300"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_009.png" id="texture_301"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_010.png" id="texture_302"]
+[ext_resource type="Texture2D" path="res://assets/characters/silver_rogue_sword_48x64_candidate/Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_011.png" id="texture_303"]
+
+[resource]
+animations = [{
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_0")}, {"duration": 1.0, "texture": ExtResource("texture_1")}, {"duration": 1.0, "texture": ExtResource("texture_2")}, {"duration": 1.0, "texture": ExtResource("texture_3")}, {"duration": 1.0, "texture": ExtResource("texture_4")}, {"duration": 1.0, "texture": ExtResource("texture_5")}, {"duration": 1.0, "texture": ExtResource("texture_6")}, {"duration": 1.0, "texture": ExtResource("texture_7")}],
+"loop": true,
+"name": &"idle_down",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_64")}, {"duration": 1.0, "texture": ExtResource("texture_65")}, {"duration": 1.0, "texture": ExtResource("texture_66")}, {"duration": 1.0, "texture": ExtResource("texture_67")}, {"duration": 1.0, "texture": ExtResource("texture_68")}, {"duration": 1.0, "texture": ExtResource("texture_69")}, {"duration": 1.0, "texture": ExtResource("texture_70")}, {"duration": 1.0, "texture": ExtResource("texture_71")}],
+"loop": true,
+"name": &"walk_down",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_64")}, {"duration": 1.0, "texture": ExtResource("texture_65")}, {"duration": 1.0, "texture": ExtResource("texture_66")}, {"duration": 1.0, "texture": ExtResource("texture_67")}, {"duration": 1.0, "texture": ExtResource("texture_68")}, {"duration": 1.0, "texture": ExtResource("texture_69")}, {"duration": 1.0, "texture": ExtResource("texture_70")}, {"duration": 1.0, "texture": ExtResource("texture_71")}],
+"loop": true,
+"name": &"run_down",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_128")}, {"duration": 1.0, "texture": ExtResource("texture_129")}, {"duration": 1.0, "texture": ExtResource("texture_130")}, {"duration": 1.0, "texture": ExtResource("texture_131")}, {"duration": 1.0, "texture": ExtResource("texture_132")}, {"duration": 1.0, "texture": ExtResource("texture_133")}, {"duration": 1.0, "texture": ExtResource("texture_134")}, {"duration": 1.0, "texture": ExtResource("texture_135")}],
+"loop": true,
+"name": &"armed_idle_down",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_192")}, {"duration": 1.0, "texture": ExtResource("texture_193")}, {"duration": 1.0, "texture": ExtResource("texture_194")}, {"duration": 1.0, "texture": ExtResource("texture_195")}, {"duration": 1.0, "texture": ExtResource("texture_196")}, {"duration": 1.0, "texture": ExtResource("texture_197")}, {"duration": 1.0, "texture": ExtResource("texture_198")}, {"duration": 1.0, "texture": ExtResource("texture_199")}],
+"loop": true,
+"name": &"armed_walk_down",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_192")}, {"duration": 1.0, "texture": ExtResource("texture_193")}, {"duration": 1.0, "texture": ExtResource("texture_194")}, {"duration": 1.0, "texture": ExtResource("texture_195")}, {"duration": 1.0, "texture": ExtResource("texture_196")}, {"duration": 1.0, "texture": ExtResource("texture_197")}, {"duration": 1.0, "texture": ExtResource("texture_198")}, {"duration": 1.0, "texture": ExtResource("texture_199")}],
+"loop": true,
+"name": &"armed_run_down",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_256")}, {"duration": 1.0, "texture": ExtResource("texture_257")}, {"duration": 1.0, "texture": ExtResource("texture_258")}, {"duration": 1.0, "texture": ExtResource("texture_259")}, {"duration": 1.0, "texture": ExtResource("texture_260")}, {"duration": 1.0, "texture": ExtResource("texture_261")}, {"duration": 1.0, "texture": ExtResource("texture_262")}, {"duration": 1.0, "texture": ExtResource("texture_263")}, {"duration": 1.0, "texture": ExtResource("texture_264")}, {"duration": 1.0, "texture": ExtResource("texture_265")}, {"duration": 1.0, "texture": ExtResource("texture_266")}, {"duration": 1.0, "texture": ExtResource("texture_267")}],
+"loop": false,
+"name": &"armed_attack_down",
+"speed": 24.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_8")}, {"duration": 1.0, "texture": ExtResource("texture_9")}, {"duration": 1.0, "texture": ExtResource("texture_10")}, {"duration": 1.0, "texture": ExtResource("texture_11")}, {"duration": 1.0, "texture": ExtResource("texture_12")}, {"duration": 1.0, "texture": ExtResource("texture_13")}, {"duration": 1.0, "texture": ExtResource("texture_14")}, {"duration": 1.0, "texture": ExtResource("texture_15")}],
+"loop": true,
+"name": &"idle_down_right",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_72")}, {"duration": 1.0, "texture": ExtResource("texture_73")}, {"duration": 1.0, "texture": ExtResource("texture_74")}, {"duration": 1.0, "texture": ExtResource("texture_75")}, {"duration": 1.0, "texture": ExtResource("texture_76")}, {"duration": 1.0, "texture": ExtResource("texture_77")}, {"duration": 1.0, "texture": ExtResource("texture_78")}, {"duration": 1.0, "texture": ExtResource("texture_79")}],
+"loop": true,
+"name": &"walk_down_right",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_72")}, {"duration": 1.0, "texture": ExtResource("texture_73")}, {"duration": 1.0, "texture": ExtResource("texture_74")}, {"duration": 1.0, "texture": ExtResource("texture_75")}, {"duration": 1.0, "texture": ExtResource("texture_76")}, {"duration": 1.0, "texture": ExtResource("texture_77")}, {"duration": 1.0, "texture": ExtResource("texture_78")}, {"duration": 1.0, "texture": ExtResource("texture_79")}],
+"loop": true,
+"name": &"run_down_right",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_136")}, {"duration": 1.0, "texture": ExtResource("texture_137")}, {"duration": 1.0, "texture": ExtResource("texture_138")}, {"duration": 1.0, "texture": ExtResource("texture_139")}, {"duration": 1.0, "texture": ExtResource("texture_140")}, {"duration": 1.0, "texture": ExtResource("texture_141")}, {"duration": 1.0, "texture": ExtResource("texture_142")}, {"duration": 1.0, "texture": ExtResource("texture_143")}],
+"loop": true,
+"name": &"armed_idle_down_right",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_200")}, {"duration": 1.0, "texture": ExtResource("texture_201")}, {"duration": 1.0, "texture": ExtResource("texture_202")}, {"duration": 1.0, "texture": ExtResource("texture_203")}, {"duration": 1.0, "texture": ExtResource("texture_204")}, {"duration": 1.0, "texture": ExtResource("texture_205")}, {"duration": 1.0, "texture": ExtResource("texture_206")}, {"duration": 1.0, "texture": ExtResource("texture_207")}],
+"loop": true,
+"name": &"armed_walk_down_right",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_200")}, {"duration": 1.0, "texture": ExtResource("texture_201")}, {"duration": 1.0, "texture": ExtResource("texture_202")}, {"duration": 1.0, "texture": ExtResource("texture_203")}, {"duration": 1.0, "texture": ExtResource("texture_204")}, {"duration": 1.0, "texture": ExtResource("texture_205")}, {"duration": 1.0, "texture": ExtResource("texture_206")}, {"duration": 1.0, "texture": ExtResource("texture_207")}],
+"loop": true,
+"name": &"armed_run_down_right",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_16")}, {"duration": 1.0, "texture": ExtResource("texture_17")}, {"duration": 1.0, "texture": ExtResource("texture_18")}, {"duration": 1.0, "texture": ExtResource("texture_19")}, {"duration": 1.0, "texture": ExtResource("texture_20")}, {"duration": 1.0, "texture": ExtResource("texture_21")}, {"duration": 1.0, "texture": ExtResource("texture_22")}, {"duration": 1.0, "texture": ExtResource("texture_23")}],
+"loop": true,
+"name": &"idle_right",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_80")}, {"duration": 1.0, "texture": ExtResource("texture_81")}, {"duration": 1.0, "texture": ExtResource("texture_82")}, {"duration": 1.0, "texture": ExtResource("texture_83")}, {"duration": 1.0, "texture": ExtResource("texture_84")}, {"duration": 1.0, "texture": ExtResource("texture_85")}, {"duration": 1.0, "texture": ExtResource("texture_86")}, {"duration": 1.0, "texture": ExtResource("texture_87")}],
+"loop": true,
+"name": &"walk_right",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_80")}, {"duration": 1.0, "texture": ExtResource("texture_81")}, {"duration": 1.0, "texture": ExtResource("texture_82")}, {"duration": 1.0, "texture": ExtResource("texture_83")}, {"duration": 1.0, "texture": ExtResource("texture_84")}, {"duration": 1.0, "texture": ExtResource("texture_85")}, {"duration": 1.0, "texture": ExtResource("texture_86")}, {"duration": 1.0, "texture": ExtResource("texture_87")}],
+"loop": true,
+"name": &"run_right",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_144")}, {"duration": 1.0, "texture": ExtResource("texture_145")}, {"duration": 1.0, "texture": ExtResource("texture_146")}, {"duration": 1.0, "texture": ExtResource("texture_147")}, {"duration": 1.0, "texture": ExtResource("texture_148")}, {"duration": 1.0, "texture": ExtResource("texture_149")}, {"duration": 1.0, "texture": ExtResource("texture_150")}, {"duration": 1.0, "texture": ExtResource("texture_151")}],
+"loop": true,
+"name": &"armed_idle_right",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_208")}, {"duration": 1.0, "texture": ExtResource("texture_209")}, {"duration": 1.0, "texture": ExtResource("texture_210")}, {"duration": 1.0, "texture": ExtResource("texture_211")}, {"duration": 1.0, "texture": ExtResource("texture_212")}, {"duration": 1.0, "texture": ExtResource("texture_213")}, {"duration": 1.0, "texture": ExtResource("texture_214")}, {"duration": 1.0, "texture": ExtResource("texture_215")}],
+"loop": true,
+"name": &"armed_walk_right",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_208")}, {"duration": 1.0, "texture": ExtResource("texture_209")}, {"duration": 1.0, "texture": ExtResource("texture_210")}, {"duration": 1.0, "texture": ExtResource("texture_211")}, {"duration": 1.0, "texture": ExtResource("texture_212")}, {"duration": 1.0, "texture": ExtResource("texture_213")}, {"duration": 1.0, "texture": ExtResource("texture_214")}, {"duration": 1.0, "texture": ExtResource("texture_215")}],
+"loop": true,
+"name": &"armed_run_right",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_268")}, {"duration": 1.0, "texture": ExtResource("texture_269")}, {"duration": 1.0, "texture": ExtResource("texture_270")}, {"duration": 1.0, "texture": ExtResource("texture_271")}, {"duration": 1.0, "texture": ExtResource("texture_272")}, {"duration": 1.0, "texture": ExtResource("texture_273")}, {"duration": 1.0, "texture": ExtResource("texture_274")}, {"duration": 1.0, "texture": ExtResource("texture_275")}, {"duration": 1.0, "texture": ExtResource("texture_276")}, {"duration": 1.0, "texture": ExtResource("texture_277")}, {"duration": 1.0, "texture": ExtResource("texture_278")}, {"duration": 1.0, "texture": ExtResource("texture_279")}],
+"loop": false,
+"name": &"armed_attack_right",
+"speed": 24.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_24")}, {"duration": 1.0, "texture": ExtResource("texture_25")}, {"duration": 1.0, "texture": ExtResource("texture_26")}, {"duration": 1.0, "texture": ExtResource("texture_27")}, {"duration": 1.0, "texture": ExtResource("texture_28")}, {"duration": 1.0, "texture": ExtResource("texture_29")}, {"duration": 1.0, "texture": ExtResource("texture_30")}, {"duration": 1.0, "texture": ExtResource("texture_31")}],
+"loop": true,
+"name": &"idle_up_right",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_88")}, {"duration": 1.0, "texture": ExtResource("texture_89")}, {"duration": 1.0, "texture": ExtResource("texture_90")}, {"duration": 1.0, "texture": ExtResource("texture_91")}, {"duration": 1.0, "texture": ExtResource("texture_92")}, {"duration": 1.0, "texture": ExtResource("texture_93")}, {"duration": 1.0, "texture": ExtResource("texture_94")}, {"duration": 1.0, "texture": ExtResource("texture_95")}],
+"loop": true,
+"name": &"walk_up_right",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_88")}, {"duration": 1.0, "texture": ExtResource("texture_89")}, {"duration": 1.0, "texture": ExtResource("texture_90")}, {"duration": 1.0, "texture": ExtResource("texture_91")}, {"duration": 1.0, "texture": ExtResource("texture_92")}, {"duration": 1.0, "texture": ExtResource("texture_93")}, {"duration": 1.0, "texture": ExtResource("texture_94")}, {"duration": 1.0, "texture": ExtResource("texture_95")}],
+"loop": true,
+"name": &"run_up_right",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_152")}, {"duration": 1.0, "texture": ExtResource("texture_153")}, {"duration": 1.0, "texture": ExtResource("texture_154")}, {"duration": 1.0, "texture": ExtResource("texture_155")}, {"duration": 1.0, "texture": ExtResource("texture_156")}, {"duration": 1.0, "texture": ExtResource("texture_157")}, {"duration": 1.0, "texture": ExtResource("texture_158")}, {"duration": 1.0, "texture": ExtResource("texture_159")}],
+"loop": true,
+"name": &"armed_idle_up_right",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_216")}, {"duration": 1.0, "texture": ExtResource("texture_217")}, {"duration": 1.0, "texture": ExtResource("texture_218")}, {"duration": 1.0, "texture": ExtResource("texture_219")}, {"duration": 1.0, "texture": ExtResource("texture_220")}, {"duration": 1.0, "texture": ExtResource("texture_221")}, {"duration": 1.0, "texture": ExtResource("texture_222")}, {"duration": 1.0, "texture": ExtResource("texture_223")}],
+"loop": true,
+"name": &"armed_walk_up_right",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_216")}, {"duration": 1.0, "texture": ExtResource("texture_217")}, {"duration": 1.0, "texture": ExtResource("texture_218")}, {"duration": 1.0, "texture": ExtResource("texture_219")}, {"duration": 1.0, "texture": ExtResource("texture_220")}, {"duration": 1.0, "texture": ExtResource("texture_221")}, {"duration": 1.0, "texture": ExtResource("texture_222")}, {"duration": 1.0, "texture": ExtResource("texture_223")}],
+"loop": true,
+"name": &"armed_run_up_right",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_32")}, {"duration": 1.0, "texture": ExtResource("texture_33")}, {"duration": 1.0, "texture": ExtResource("texture_34")}, {"duration": 1.0, "texture": ExtResource("texture_35")}, {"duration": 1.0, "texture": ExtResource("texture_36")}, {"duration": 1.0, "texture": ExtResource("texture_37")}, {"duration": 1.0, "texture": ExtResource("texture_38")}, {"duration": 1.0, "texture": ExtResource("texture_39")}],
+"loop": true,
+"name": &"idle_up",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_96")}, {"duration": 1.0, "texture": ExtResource("texture_97")}, {"duration": 1.0, "texture": ExtResource("texture_98")}, {"duration": 1.0, "texture": ExtResource("texture_99")}, {"duration": 1.0, "texture": ExtResource("texture_100")}, {"duration": 1.0, "texture": ExtResource("texture_101")}, {"duration": 1.0, "texture": ExtResource("texture_102")}, {"duration": 1.0, "texture": ExtResource("texture_103")}],
+"loop": true,
+"name": &"walk_up",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_96")}, {"duration": 1.0, "texture": ExtResource("texture_97")}, {"duration": 1.0, "texture": ExtResource("texture_98")}, {"duration": 1.0, "texture": ExtResource("texture_99")}, {"duration": 1.0, "texture": ExtResource("texture_100")}, {"duration": 1.0, "texture": ExtResource("texture_101")}, {"duration": 1.0, "texture": ExtResource("texture_102")}, {"duration": 1.0, "texture": ExtResource("texture_103")}],
+"loop": true,
+"name": &"run_up",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_32")}, {"duration": 1.0, "texture": ExtResource("texture_33")}, {"duration": 1.0, "texture": ExtResource("texture_34")}, {"duration": 1.0, "texture": ExtResource("texture_35")}, {"duration": 1.0, "texture": ExtResource("texture_36")}, {"duration": 1.0, "texture": ExtResource("texture_37")}, {"duration": 1.0, "texture": ExtResource("texture_38")}, {"duration": 1.0, "texture": ExtResource("texture_39")}],
+"loop": true,
+"name": &"armed_idle_up",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_96")}, {"duration": 1.0, "texture": ExtResource("texture_97")}, {"duration": 1.0, "texture": ExtResource("texture_98")}, {"duration": 1.0, "texture": ExtResource("texture_99")}, {"duration": 1.0, "texture": ExtResource("texture_100")}, {"duration": 1.0, "texture": ExtResource("texture_101")}, {"duration": 1.0, "texture": ExtResource("texture_102")}, {"duration": 1.0, "texture": ExtResource("texture_103")}],
+"loop": true,
+"name": &"armed_walk_up",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_96")}, {"duration": 1.0, "texture": ExtResource("texture_97")}, {"duration": 1.0, "texture": ExtResource("texture_98")}, {"duration": 1.0, "texture": ExtResource("texture_99")}, {"duration": 1.0, "texture": ExtResource("texture_100")}, {"duration": 1.0, "texture": ExtResource("texture_101")}, {"duration": 1.0, "texture": ExtResource("texture_102")}, {"duration": 1.0, "texture": ExtResource("texture_103")}],
+"loop": true,
+"name": &"armed_run_up",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_280")}, {"duration": 1.0, "texture": ExtResource("texture_281")}, {"duration": 1.0, "texture": ExtResource("texture_282")}, {"duration": 1.0, "texture": ExtResource("texture_283")}, {"duration": 1.0, "texture": ExtResource("texture_284")}, {"duration": 1.0, "texture": ExtResource("texture_285")}, {"duration": 1.0, "texture": ExtResource("texture_286")}, {"duration": 1.0, "texture": ExtResource("texture_287")}, {"duration": 1.0, "texture": ExtResource("texture_288")}, {"duration": 1.0, "texture": ExtResource("texture_289")}, {"duration": 1.0, "texture": ExtResource("texture_290")}, {"duration": 1.0, "texture": ExtResource("texture_291")}],
+"loop": false,
+"name": &"armed_attack_up",
+"speed": 24.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_40")}, {"duration": 1.0, "texture": ExtResource("texture_41")}, {"duration": 1.0, "texture": ExtResource("texture_42")}, {"duration": 1.0, "texture": ExtResource("texture_43")}, {"duration": 1.0, "texture": ExtResource("texture_44")}, {"duration": 1.0, "texture": ExtResource("texture_45")}, {"duration": 1.0, "texture": ExtResource("texture_46")}, {"duration": 1.0, "texture": ExtResource("texture_47")}],
+"loop": true,
+"name": &"idle_up_left",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_104")}, {"duration": 1.0, "texture": ExtResource("texture_105")}, {"duration": 1.0, "texture": ExtResource("texture_106")}, {"duration": 1.0, "texture": ExtResource("texture_107")}, {"duration": 1.0, "texture": ExtResource("texture_108")}, {"duration": 1.0, "texture": ExtResource("texture_109")}, {"duration": 1.0, "texture": ExtResource("texture_110")}, {"duration": 1.0, "texture": ExtResource("texture_111")}],
+"loop": true,
+"name": &"walk_up_left",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_104")}, {"duration": 1.0, "texture": ExtResource("texture_105")}, {"duration": 1.0, "texture": ExtResource("texture_106")}, {"duration": 1.0, "texture": ExtResource("texture_107")}, {"duration": 1.0, "texture": ExtResource("texture_108")}, {"duration": 1.0, "texture": ExtResource("texture_109")}, {"duration": 1.0, "texture": ExtResource("texture_110")}, {"duration": 1.0, "texture": ExtResource("texture_111")}],
+"loop": true,
+"name": &"run_up_left",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_168")}, {"duration": 1.0, "texture": ExtResource("texture_169")}, {"duration": 1.0, "texture": ExtResource("texture_170")}, {"duration": 1.0, "texture": ExtResource("texture_171")}, {"duration": 1.0, "texture": ExtResource("texture_172")}, {"duration": 1.0, "texture": ExtResource("texture_173")}, {"duration": 1.0, "texture": ExtResource("texture_174")}, {"duration": 1.0, "texture": ExtResource("texture_175")}],
+"loop": true,
+"name": &"armed_idle_up_left",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_232")}, {"duration": 1.0, "texture": ExtResource("texture_233")}, {"duration": 1.0, "texture": ExtResource("texture_234")}, {"duration": 1.0, "texture": ExtResource("texture_235")}, {"duration": 1.0, "texture": ExtResource("texture_236")}, {"duration": 1.0, "texture": ExtResource("texture_237")}, {"duration": 1.0, "texture": ExtResource("texture_238")}, {"duration": 1.0, "texture": ExtResource("texture_239")}],
+"loop": true,
+"name": &"armed_walk_up_left",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_232")}, {"duration": 1.0, "texture": ExtResource("texture_233")}, {"duration": 1.0, "texture": ExtResource("texture_234")}, {"duration": 1.0, "texture": ExtResource("texture_235")}, {"duration": 1.0, "texture": ExtResource("texture_236")}, {"duration": 1.0, "texture": ExtResource("texture_237")}, {"duration": 1.0, "texture": ExtResource("texture_238")}, {"duration": 1.0, "texture": ExtResource("texture_239")}],
+"loop": true,
+"name": &"armed_run_up_left",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_48")}, {"duration": 1.0, "texture": ExtResource("texture_49")}, {"duration": 1.0, "texture": ExtResource("texture_50")}, {"duration": 1.0, "texture": ExtResource("texture_51")}, {"duration": 1.0, "texture": ExtResource("texture_52")}, {"duration": 1.0, "texture": ExtResource("texture_53")}, {"duration": 1.0, "texture": ExtResource("texture_54")}, {"duration": 1.0, "texture": ExtResource("texture_55")}],
+"loop": true,
+"name": &"idle_left",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_112")}, {"duration": 1.0, "texture": ExtResource("texture_113")}, {"duration": 1.0, "texture": ExtResource("texture_114")}, {"duration": 1.0, "texture": ExtResource("texture_115")}, {"duration": 1.0, "texture": ExtResource("texture_116")}, {"duration": 1.0, "texture": ExtResource("texture_117")}, {"duration": 1.0, "texture": ExtResource("texture_118")}, {"duration": 1.0, "texture": ExtResource("texture_119")}],
+"loop": true,
+"name": &"walk_left",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_112")}, {"duration": 1.0, "texture": ExtResource("texture_113")}, {"duration": 1.0, "texture": ExtResource("texture_114")}, {"duration": 1.0, "texture": ExtResource("texture_115")}, {"duration": 1.0, "texture": ExtResource("texture_116")}, {"duration": 1.0, "texture": ExtResource("texture_117")}, {"duration": 1.0, "texture": ExtResource("texture_118")}, {"duration": 1.0, "texture": ExtResource("texture_119")}],
+"loop": true,
+"name": &"run_left",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_176")}, {"duration": 1.0, "texture": ExtResource("texture_177")}, {"duration": 1.0, "texture": ExtResource("texture_178")}, {"duration": 1.0, "texture": ExtResource("texture_179")}, {"duration": 1.0, "texture": ExtResource("texture_180")}, {"duration": 1.0, "texture": ExtResource("texture_181")}, {"duration": 1.0, "texture": ExtResource("texture_182")}, {"duration": 1.0, "texture": ExtResource("texture_183")}],
+"loop": true,
+"name": &"armed_idle_left",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_240")}, {"duration": 1.0, "texture": ExtResource("texture_241")}, {"duration": 1.0, "texture": ExtResource("texture_242")}, {"duration": 1.0, "texture": ExtResource("texture_243")}, {"duration": 1.0, "texture": ExtResource("texture_244")}, {"duration": 1.0, "texture": ExtResource("texture_245")}, {"duration": 1.0, "texture": ExtResource("texture_246")}, {"duration": 1.0, "texture": ExtResource("texture_247")}],
+"loop": true,
+"name": &"armed_walk_left",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_240")}, {"duration": 1.0, "texture": ExtResource("texture_241")}, {"duration": 1.0, "texture": ExtResource("texture_242")}, {"duration": 1.0, "texture": ExtResource("texture_243")}, {"duration": 1.0, "texture": ExtResource("texture_244")}, {"duration": 1.0, "texture": ExtResource("texture_245")}, {"duration": 1.0, "texture": ExtResource("texture_246")}, {"duration": 1.0, "texture": ExtResource("texture_247")}],
+"loop": true,
+"name": &"armed_run_left",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_292")}, {"duration": 1.0, "texture": ExtResource("texture_293")}, {"duration": 1.0, "texture": ExtResource("texture_294")}, {"duration": 1.0, "texture": ExtResource("texture_295")}, {"duration": 1.0, "texture": ExtResource("texture_296")}, {"duration": 1.0, "texture": ExtResource("texture_297")}, {"duration": 1.0, "texture": ExtResource("texture_298")}, {"duration": 1.0, "texture": ExtResource("texture_299")}, {"duration": 1.0, "texture": ExtResource("texture_300")}, {"duration": 1.0, "texture": ExtResource("texture_301")}, {"duration": 1.0, "texture": ExtResource("texture_302")}, {"duration": 1.0, "texture": ExtResource("texture_303")}],
+"loop": false,
+"name": &"armed_attack_left",
+"speed": 24.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_56")}, {"duration": 1.0, "texture": ExtResource("texture_57")}, {"duration": 1.0, "texture": ExtResource("texture_58")}, {"duration": 1.0, "texture": ExtResource("texture_59")}, {"duration": 1.0, "texture": ExtResource("texture_60")}, {"duration": 1.0, "texture": ExtResource("texture_61")}, {"duration": 1.0, "texture": ExtResource("texture_62")}, {"duration": 1.0, "texture": ExtResource("texture_63")}],
+"loop": true,
+"name": &"idle_down_left",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_120")}, {"duration": 1.0, "texture": ExtResource("texture_121")}, {"duration": 1.0, "texture": ExtResource("texture_122")}, {"duration": 1.0, "texture": ExtResource("texture_123")}, {"duration": 1.0, "texture": ExtResource("texture_124")}, {"duration": 1.0, "texture": ExtResource("texture_125")}, {"duration": 1.0, "texture": ExtResource("texture_126")}, {"duration": 1.0, "texture": ExtResource("texture_127")}],
+"loop": true,
+"name": &"walk_down_left",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_120")}, {"duration": 1.0, "texture": ExtResource("texture_121")}, {"duration": 1.0, "texture": ExtResource("texture_122")}, {"duration": 1.0, "texture": ExtResource("texture_123")}, {"duration": 1.0, "texture": ExtResource("texture_124")}, {"duration": 1.0, "texture": ExtResource("texture_125")}, {"duration": 1.0, "texture": ExtResource("texture_126")}, {"duration": 1.0, "texture": ExtResource("texture_127")}],
+"loop": true,
+"name": &"run_down_left",
+"speed": 13.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_184")}, {"duration": 1.0, "texture": ExtResource("texture_185")}, {"duration": 1.0, "texture": ExtResource("texture_186")}, {"duration": 1.0, "texture": ExtResource("texture_187")}, {"duration": 1.0, "texture": ExtResource("texture_188")}, {"duration": 1.0, "texture": ExtResource("texture_189")}, {"duration": 1.0, "texture": ExtResource("texture_190")}, {"duration": 1.0, "texture": ExtResource("texture_191")}],
+"loop": true,
+"name": &"armed_idle_down_left",
+"speed": 6.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_248")}, {"duration": 1.0, "texture": ExtResource("texture_249")}, {"duration": 1.0, "texture": ExtResource("texture_250")}, {"duration": 1.0, "texture": ExtResource("texture_251")}, {"duration": 1.0, "texture": ExtResource("texture_252")}, {"duration": 1.0, "texture": ExtResource("texture_253")}, {"duration": 1.0, "texture": ExtResource("texture_254")}, {"duration": 1.0, "texture": ExtResource("texture_255")}],
+"loop": true,
+"name": &"armed_walk_down_left",
+"speed": 8.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("texture_248")}, {"duration": 1.0, "texture": ExtResource("texture_249")}, {"duration": 1.0, "texture": ExtResource("texture_250")}, {"duration": 1.0, "texture": ExtResource("texture_251")}, {"duration": 1.0, "texture": ExtResource("texture_252")}, {"duration": 1.0, "texture": ExtResource("texture_253")}, {"duration": 1.0, "texture": ExtResource("texture_254")}, {"duration": 1.0, "texture": ExtResource("texture_255")}],
+"loop": true,
+"name": &"armed_run_down_left",
+"speed": 13.0
+}]

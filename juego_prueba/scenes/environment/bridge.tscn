@@ -1,0 +1,64 @@
+[gd_scene load_steps=7 format=3]
+
+[sub_resource type="StandardMaterial3D" id="WoodMaterial"]
+albedo_color = Color(0.42, 0.23, 0.09, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="RailMaterial"]
+albedo_color = Color(0.25, 0.12, 0.04, 1)
+roughness = 1.0
+
+[sub_resource type="BoxMesh" id="DeckMesh"]
+size = Vector3(4.5, 0.28, 10)
+
+[sub_resource type="BoxMesh" id="RailMesh"]
+size = Vector3(0.18, 0.18, 10)
+
+[sub_resource type="BoxMesh" id="PostMesh"]
+size = Vector3(0.2, 1.0, 0.2)
+
+[sub_resource type="BoxShape3D" id="DeckShape"]
+size = Vector3(4.5, 0.28, 10)
+
+[node name="Bridge" type="StaticBody3D"]
+collision_layer = 1
+collision_mask = 6
+
+[node name="Deck" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.14, 0)
+material_override = SubResource("WoodMaterial")
+mesh = SubResource("DeckMesh")
+
+[node name="LeftRail" type="MeshInstance3D" parent="."]
+position = Vector3(-2.15, 0.9, 0)
+material_override = SubResource("RailMaterial")
+mesh = SubResource("RailMesh")
+
+[node name="RightRail" type="MeshInstance3D" parent="."]
+position = Vector3(2.15, 0.9, 0)
+material_override = SubResource("RailMaterial")
+mesh = SubResource("RailMesh")
+
+[node name="LeftPost1" type="MeshInstance3D" parent="."]
+position = Vector3(-2.15, 0.5, -4.5)
+material_override = SubResource("RailMaterial")
+mesh = SubResource("PostMesh")
+
+[node name="LeftPost2" type="MeshInstance3D" parent="."]
+position = Vector3(-2.15, 0.5, 4.5)
+material_override = SubResource("RailMaterial")
+mesh = SubResource("PostMesh")
+
+[node name="RightPost1" type="MeshInstance3D" parent="."]
+position = Vector3(2.15, 0.5, -4.5)
+material_override = SubResource("RailMaterial")
+mesh = SubResource("PostMesh")
+
+[node name="RightPost2" type="MeshInstance3D" parent="."]
+position = Vector3(2.15, 0.5, 4.5)
+material_override = SubResource("RailMaterial")
+mesh = SubResource("PostMesh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.14, 0)
+shape = SubResource("DeckShape")

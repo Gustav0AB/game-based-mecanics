@@ -1,0 +1,22 @@
+{
+  "group_id": null,
+  "objects": [
+    {
+      "id": "17fca5cb-9333-4f97-9c4d-bfbec60528c8",
+      "name": "grass v1",
+      "prompt": "crea cesped verde que pueda reutilizar para un mapa 3d",
+      "size": {
+        "width": 48,
+        "height": 48
+      },
+      "directions": 1,
+      "view": "low top-down",
+      "rotations": {
+        "unknown": "rotations/unknown.png"
+      },
+      "animations": {}
+    }
+  ],
+  "export_version": "1.0",
+  "export_date": "2026-07-26T22:17:18.306685"
+}

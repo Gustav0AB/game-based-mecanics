@@ -1,0 +1,271 @@
+{
+  "group_id": null,
+  "states": [
+    {
+      "character": {
+        "id": "e42b0c7f-2b87-4eab-98f0-54884713dd85",
+        "name": "Exact same young silver-haired rogue from the reference, identical face, hair, crimson jacket, scarf, black shirt, dark blue trousers, gloves, boots, anatomy and scale; now holding one simple short steel sword naturally in the right hand, full body and feet visible, no other weapon, consistent readable sword silhouette in all eight directions",
+        "prompt": "Exact same young silver-haired rogue from the reference, identical face, hair, crimson jacket, scarf, black shirt, dark blue trousers, gloves, boots, anatomy and scale; now holding one simple short steel sword naturally in the right hand, full body and feet visible, no other weapon, consistent readable sword silhouette in all eight directions",
+        "size": {
+          "width": 124,
+          "height": 124
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-07-26T22:41:17.179091+00:00"
+      },
+      "folder": "Exact_same_young_silver-haired_rogue_from_the_refe",
+      "frames": {
+        "rotations": {
+          "south": "Exact_same_young_silver-haired_rogue_from_the_refe/rotations/south.png",
+          "south-east": "Exact_same_young_silver-haired_rogue_from_the_refe/rotations/south-east.png",
+          "east": "Exact_same_young_silver-haired_rogue_from_the_refe/rotations/east.png",
+          "north-east": "Exact_same_young_silver-haired_rogue_from_the_refe/rotations/north-east.png",
+          "north": "Exact_same_young_silver-haired_rogue_from_the_refe/rotations/north.png",
+          "north-west": "Exact_same_young_silver-haired_rogue_from_the_refe/rotations/north-west.png",
+          "west": "Exact_same_young_silver-haired_rogue_from_the_refe/rotations/west.png",
+          "south-west": "Exact_same_young_silver-haired_rogue_from_the_refe/rotations/south-west.png"
+        },
+        "animations": {
+          "idle_armed": {
+            "south-east": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-east/frame_007.png"
+            ],
+            "north-east": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-east/frame_007.png"
+            ],
+            "west": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/west/frame_007.png"
+            ],
+            "south-west": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south-west/frame_007.png"
+            ],
+            "south": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/south/frame_007.png"
+            ],
+            "north-west": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north-west/frame_007.png"
+            ],
+            "north": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/north/frame_007.png"
+            ],
+            "east": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed/east/frame_007.png"
+            ]
+          },
+          "attack_sword": {
+            "south": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_007.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_008.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_009.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_010.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/south/frame_011.png"
+            ],
+            "east": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_007.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_008.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_009.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_010.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/east/frame_011.png"
+            ],
+            "west": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_007.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_008.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_009.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_010.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/west/frame_011.png"
+            ],
+            "north": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_007.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_008.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_009.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_010.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/attack_sword/north/frame_011.png"
+            ]
+          },
+          "walk_armed": {
+            "south": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south/frame_007.png"
+            ],
+            "west": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/west/frame_007.png"
+            ],
+            "south-east": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-east/frame_007.png"
+            ],
+            "north": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north/frame_007.png"
+            ],
+            "south-west": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/south-west/frame_007.png"
+            ],
+            "north-west": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-west/frame_007.png"
+            ],
+            "north-east": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/north-east/frame_007.png"
+            ],
+            "east": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/walk_armed/east/frame_007.png"
+            ]
+          },
+          "idle_armed_north_fixed": {
+            "north": [
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed_north_fixed/north/frame_000.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed_north_fixed/north/frame_001.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed_north_fixed/north/frame_002.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed_north_fixed/north/frame_003.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed_north_fixed/north/frame_004.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed_north_fixed/north/frame_005.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed_north_fixed/north/frame_006.png",
+              "Exact_same_young_silver-haired_rogue_from_the_refe/animations/idle_armed_north_fixed/north/frame_007.png"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-07-27T00:19:03.637640"
+}

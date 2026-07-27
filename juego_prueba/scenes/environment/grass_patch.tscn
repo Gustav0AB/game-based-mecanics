@@ -1,0 +1,36 @@
+[gd_scene load_steps=3 format=3]
+
+[sub_resource type="StandardMaterial3D" id="GrassMaterial"]
+albedo_color = Color(0.18, 0.48, 0.16, 1)
+roughness = 1.0
+
+[sub_resource type="BoxMesh" id="BladeMesh"]
+size = Vector3(0.08, 0.45, 0.08)
+
+[node name="GrassPatch" type="Node3D"]
+
+[node name="Blade1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.28, 0.22, 0.12)
+rotation_degrees = Vector3(0, 0, -12)
+material_override = SubResource("GrassMaterial")
+mesh = SubResource("BladeMesh")
+
+[node name="Blade2" type="MeshInstance3D" parent="."]
+position = Vector3(-0.08, 0.27, -0.1)
+scale = Vector3(1, 1.2, 1)
+rotation_degrees = Vector3(0, 0, 8)
+material_override = SubResource("GrassMaterial")
+mesh = SubResource("BladeMesh")
+
+[node name="Blade3" type="MeshInstance3D" parent="."]
+position = Vector3(0.14, 0.2, 0.08)
+scale = Vector3(1, 0.85, 1)
+rotation_degrees = Vector3(0, 0, -7)
+material_override = SubResource("GrassMaterial")
+mesh = SubResource("BladeMesh")
+
+[node name="Blade4" type="MeshInstance3D" parent="."]
+position = Vector3(0.32, 0.25, -0.04)
+rotation_degrees = Vector3(0, 0, 13)
+material_override = SubResource("GrassMaterial")
+mesh = SubResource("BladeMesh")
